@@ -1,6 +1,6 @@
 # k-industry-quality
 
-K1849 · 测量质量标识 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1849 · 测量质量标识 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 工业测量质量标识判定引擎，依据传感器在线状态、工程量程上下限 [lo, hi] 与缺测哨兵值判定 GOOD/OUT_OF_RANGE/BAD 质量码。
 
@@ -11,7 +11,7 @@ K1849 · 测量质量标识 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import industry_quality;`：
 
 ```sh
-k add kense-labs/k-industry-quality --version "^0.1.0"
+k add kense-labs/k-industry-quality --version "^0.1.1"
 k lock
 k audit
 ```
