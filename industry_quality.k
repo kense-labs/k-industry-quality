@@ -1,7 +1,7 @@
 namespace industry_quality;
 
 import std;
-import .internal.core;
+import .internal.industry_quality_core;
 
 struct QualityTag {
     ok:           bool = false,
@@ -27,5 +27,5 @@ fn mark_quality(value: i64, min_eng: i64, max_eng: i64, sensor_ok: bool) -> Qual
         return QualityTag { ok: false, rc: 2, quality_code: 2, usable: false };
     }
     let q: i64 = 0;
-    return QualityTag { ok: true, rc: 0, quality_code: q, usable: core::quality_usable(q) };
+    return QualityTag { ok: true, rc: 0, quality_code: q, usable: industry_quality_core::quality_usable(q) };
 }
