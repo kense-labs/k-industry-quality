@@ -1,0 +1,8 @@
+{
+  "scope": "工业测量质量标识判定引擎，依据传感器在线状态、工程量程上下限 [lo, hi] 与缺测哨兵值判定 GOOD/OUT_OF_RANGE/BAD 质量码。",
+  "domain": "正常量程内、超上限/下限、传感器故障与倒置量程共 24 组质量标记验证。",
+  "mutant": [
+    "    if value < min_eng || value > max_eng {",
+    "    if value < min_eng {"
+  ]
+}
