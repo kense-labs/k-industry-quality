@@ -10,13 +10,13 @@ struct QualityTag {
     usable:       bool = false,
 }
 
-fn quality_diagnostic(rc: i64) -> const u8[:] {
+inline fn quality_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_engineering_range"; }
     return "measurement_not_good_quality";
 }
 
-fn mark_quality(value: i64, min_eng: i64, max_eng: i64, sensor_ok: bool) -> QualityTag {
+inline fn mark_quality(value: i64, min_eng: i64, max_eng: i64, sensor_ok: bool) -> QualityTag {
     if min_eng >= max_eng {
         return QualityTag { ok: false, rc: 1, quality_code: 2, usable: false };
     }
